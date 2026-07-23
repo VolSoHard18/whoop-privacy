@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Privacy Policy for Michael's Personal WHOOP Analytics application." />
-  <title>Privacy Policy | Michael's Personal WHOOP Analytics</title>
+  <meta name="description" content="Privacy Policy for Michael's Personal Health Dashboard." />
+  <title>Privacy Policy | Michael's Personal Health Dashboard</title>
   <style>
     :root {
       color-scheme: light dark;
@@ -62,66 +62,90 @@
   <main>
     <article>
       <h1>Privacy Policy</h1>
-      <p class="muted"><strong>Application:</strong> Michael's Personal WHOOP Analytics<br>
-      <strong>Effective date:</strong> July 22, 2026</p>
+      <p class="muted"><strong>Application:</strong> Michael's Personal Health Dashboard<br>
+      <strong>Effective date:</strong> July 23, 2026</p>
 
       <p>
-        This application is a private, personal-use integration created to allow its authorized user
-        to retrieve and analyze health and fitness information from WHOOP.
+        This is a private, personal-use application that allows its authorized user to retrieve,
+        organize, compare, and analyze health and fitness information from WHOOP and Google Health,
+        including information synchronized from Fitbit devices.
       </p>
 
       <h2>Information the Application Accesses</h2>
       <p>
-        After the user grants permission through WHOOP's OAuth authorization process, the application
-        may access authorized WHOOP information such as profile information, sleep, recovery, physiological
-        cycles, workouts, strain, heart-rate-related metrics, and body measurements.
+        After the user grants permission through the applicable OAuth authorization process, the
+        application may access only the selected read-only categories: WHOOP recovery, cycles, sleep,
+        workouts, strain, heart-rate-related metrics, and body measurements; and Google Health activity
+        and fitness data, sleep data, health metrics and measurements, paired-device status, and, only
+        when separately authorized, GPS location recorded during exercise. The application does not
+        request permission to write, edit, or delete provider health records.
       </p>
 
       <h2>How Information Is Used</h2>
       <p>
-        Information is used only to display, organize, summarize, and analyze the authorized user's
-        personal health and fitness data. The application does not use the information for advertising,
-        profiling unrelated to the requested analysis, or sale to third parties.
+        The information is used only to provide visible personal-dashboard features: displaying and
+        summarizing activity, sleep, recovery, workouts, and health measurements; calculating labeled
+        trends; comparing source-specific measurements; identifying probable duplicate workout events
+        without deleting the original records; and showing connection and synchronization status. The
+        application does not use the information for advertising, unrelated profiling, sale, medical
+        diagnosis, or treatment.
+      </p>
+
+      <h2>Google Health API Limited Use</h2>
+      <p>
+        The use of information received from Google Health API and/or Developer Tools will adhere to the
+        <a href="https://developers.google.com/health/policies/health-api-developer-user-data-policy">Google Health API Developer and User Data Policy</a>,
+        including the Limited Use requirements.
       </p>
 
       <h2>Data Sharing</h2>
       <p>
-        Personal information is not sold, rented, or shared with third parties except when necessary
-        to operate user-requested services, comply with applicable law, protect security, or when the
-        user expressly authorizes such sharing.
+        Personal health and fitness information is not sold, rented, used for advertising, or shared
+        with data brokers. This local personal-use version does not send provider health data or
+        credentials to GitHub, ChatGPT, analytics services, or other third parties. Information may be
+        disclosed only when required by law, necessary to protect the security of the application, or
+        expressly authorized by the user for a clearly disclosed feature.
       </p>
 
       <h2>Data Storage and Security</h2>
       <p>
-        OAuth credentials, access tokens, refresh tokens, and retrieved data should be stored using
-        reasonable security safeguards and should not be placed in public source code. Access is limited
-        to the authorized user and systems required to operate the application.
+        OAuth client credentials are stored only in a local environment file. OAuth access and refresh
+        tokens are encrypted at rest in a local database and are separated by provider. The application
+        binds to the local computer and is not deployed as a public health-data service. Recent retrieved
+        records may be held temporarily in local process memory or a local cache to provide the dashboard.
+        Credentials, tokens, encryption keys, databases, logs containing sensitive information, and
+        health-data exports are excluded from source control.
       </p>
 
       <h2>Data Retention and Deletion</h2>
       <p>
-        Data is retained only for as long as needed for the application's personal analytics functions.
-        The user may revoke the application's access through WHOOP or request deletion of locally stored
-        information by contacting the address below.
+        Tokens are retained locally until the user disconnects the corresponding provider or deletes the
+        local application data. Health records are retained only for as long as needed for the application's
+        disclosed personal analytics features. The user can disconnect WHOOP or Google Health independently.
+        A disconnect attempts to revoke that provider's authorization and deletes that provider's locally
+        stored token without affecting the other provider. The user may delete locally stored health data
+        and caches from the application and may contact the address below for assistance.
       </p>
 
-      <h2>User Choices</h2>
+      <h2>User Choices and Revocation</h2>
       <p>
-        The user controls access through WHOOP's authorization process and may revoke authorization at
-        any time. Revoking authorization stops future API access but may not automatically delete data
-        previously stored by the application.
+        The user chooses which read-only permissions to grant and may withhold optional permissions such
+        as exercise-location access. WHOOP access can be managed through WHOOP account settings. Google
+        Health access can be managed through the Google Account's third-party connections and authorization
+        settings. Revoking authorization stops future API access but may not automatically delete records
+        previously stored locally; local deletion is available separately.
       </p>
 
       <h2>Children's Privacy</h2>
       <p>
         This application is not directed to children under 13 and is not intended to knowingly collect
-        personal information from children.
+        children's personal information.
       </p>
 
       <h2>Changes to This Policy</h2>
       <p>
-        This policy may be updated if the application's functionality, data practices, or availability
-        changes. The effective date shown above will be updated when material changes are made.
+        This policy may be updated when data sources, requested permissions, storage, sharing, or application
+        functionality changes. The effective date will be updated when material changes are published.
       </p>
 
       <h2>Contact</h2>
@@ -131,11 +155,11 @@
       </p>
 
       <p class="muted">
-        WHOOP is a trademark of its respective owner. This personal application is not endorsed by or
-        affiliated with WHOOP unless expressly stated otherwise.
+        WHOOP, Fitbit, Google Health, and Google are trademarks of their respective owners. This personal
+        application is not endorsed by or affiliated with those companies unless expressly stated otherwise.
       </p>
     </article>
-    <footer>Michael's Personal WHOOP Analytics</footer>
+    <footer>Michael's Personal Health Dashboard</footer>
   </main>
 </body>
 </html>
